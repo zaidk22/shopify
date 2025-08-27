@@ -1,16 +1,29 @@
-# shopify
+A Flutter application that displays products from a Shopify store with lazy loading functionality and product sharing capabilities.
 
-A new Flutter project.
+Features
+📱 Product Listing: Display Shopify products with title, image, price, and compare-at-price
 
-## Getting Started
+🔄 Lazy Loading: Loads first 10 products and loads next 10 when scrolling to bottom
 
-This project is a starting point for a Flutter application.
+📤 Share Functionality: Tap any product to share its URL via native share sheet
 
-A few resources to get you started if this is your first Flutter project:
+🎨 Clean UI: Modern and responsive Flutter design
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🏗️ BLoC Architecture: State management using BLoC pattern
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🌐 GraphQL API: Integration with Shopify Storefront API
+
+Installation
+1. Clone the repository
+   git clone https://github.com/zaidk22/shopify
+
+2. Install dependencies
+   flutter pub get
+
+3. Run the application
+   flutter run
+
+
+
+
+
